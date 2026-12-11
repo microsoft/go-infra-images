@@ -25,7 +25,6 @@ parameters:
     displayName: >
       The run ID (build ID) that produced the images that this run should publish.
       Use the default value to build and publish new images during this run.
-
     type: string
     default: '$(Build.BuildId)'
   - name: publishRepoPrefix
@@ -33,7 +32,6 @@ parameters:
       The repo prefix to use when publishing images to the intermediate ACR. Use "unlisted/"
       when building an official branch. Use "dev/" when building an unofficial or
       custom branch that shouldn't be published to MAR.
-
     type: string
     default: dev/
 variables:
